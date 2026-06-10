@@ -7,7 +7,7 @@ A full-stack task management app built with React (Vite + TypeScript) on the fro
 ## Live Demo
 
 - Frontend: https://taskmanager-18.netlify.app
-- Backend: https://task-manager-api-vazy.onrender.com/api
+- Backend: https://task-manager-api-vazy.onrender.com/
 
 ---
 
